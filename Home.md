@@ -1,3 +1,8 @@
+# Table of Contents
+1. [Heading 1](#Heading-1)
+2. [Heading 2](#Heading-2)
+3. [Heading 3](#Heading-3)
+
 # Heading 1
 
 Here is my text.
@@ -13,5 +18,7 @@ Here is my text.
 ### Heading 3
 
 
-
 Welcome to the Jeanie-Rodriguez-Portfolio wiki!
+
+[jeanie.h.rodriguez@gmail.com](mailto:jeanie.h.rodriguez@gmail.com)
+
