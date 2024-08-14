@@ -3,6 +3,8 @@
 2. [Heading 2](#Heading-2)
 3. [Heading 3](#Heading-3)
 
+![An image of Jeanie Rodriguez. ](
+
 # Heading 1
 
 Here is my text.
