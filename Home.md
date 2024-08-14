@@ -3,8 +3,6 @@
 2. [Heading 2](#Heading-2)
 3. [Heading 3](#Heading-3)
 
-![An image of Jeanie Rodriguez. ](
-
 # Heading 1
 
 Here is my text.
@@ -19,8 +17,12 @@ Here is my text.
 
 ### Heading 3
 
-
 Welcome to the Jeanie-Rodriguez-Portfolio wiki!
 
 [jeanie.h.rodriguez@gmail.com](mailto:jeanie.h.rodriguez@gmail.com)
+
+<div align="left">
+     <a href="https://www.youtube.com/watch?v=-j2K3A1S5ak">
+          <img src="https://img.youtube.com/vi/-j2K3A1S5ak/0.jpg"style="width:100%;">
+
 
