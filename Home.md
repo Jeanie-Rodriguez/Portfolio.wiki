@@ -1,7 +1,7 @@
 # Jeanie Rodriguez's Portfolio
 
-## Work Samples
-* [Projects](#Projects)
+## Contents
+* [Work Samples](#Work-Samples)
   * [Standard Operating Procedures](#Standard-Operating-Procedures)
   * [User Guides](#User-Guides)
   * [Infographics](#Infographics)
