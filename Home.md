@@ -1,19 +1,30 @@
 # Jeanie Rodriguez's Portfolio
 
-## Table of Contents
-* [Standard Operating Procedures](#Standard-Operating-Procedures)
-* [User Guides](#User-Guides)
-* [Infographics](#Infographics)
-* [Support Documentation](#Support-Documentation)
+## Work Samples
+* [Projects](#Projects)
+  * [Standard Operating Procedures](#Standard-Operating-Procedures)
+  * [User Guides](#User-Guides)
+  * [Infographics](#Infographics)
+  * [Support Documentation](#Support-Documentation)
+* [Skills](#Skills)
 * [Contact Information](#Contact-Information)
 
-## Standard Operating Procedures
+## Work Samples
 
-## User Guides
+### Standard Operating Procedures
 
-## Infographics
+### User Guides
 
-## Support Documentation
+### Infographics
+
+### Support Documentation
+
+### Skills
+
+### Contact Information
+✉️ [jeanie.h.rodriguez@gmail.com](mailto:jeanie.h.rodriguez@gmail.com)
+
+💼 [LinkedIn](https://www.linkedin.com/in/jeanie-rodriguez/)
 
 ## Extra
 This is to show I can create a table using markdown.
@@ -27,8 +38,3 @@ This is to show I can embed a video using markdown.
 <div align="left">
      <a href="https://www.youtube.com/watch?v=-j2K3A1S5ak">
           <img src="https://img.youtube.com/vi/-j2K3A1S5ak/0.jpg"style="width:100%;">
-
-## Contact Information
-✉️ [jeanie.h.rodriguez@gmail.com](mailto:jeanie.h.rodriguez@gmail.com)
-
-💼 [LinkedIn](https://www.linkedin.com/in/jeanie-rodriguez/)
