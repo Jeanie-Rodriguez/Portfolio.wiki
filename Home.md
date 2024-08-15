@@ -37,9 +37,21 @@ Here is an example of an SOP I created for... PENDING EXAMPLE
 
 ### User Guides
 
+Throughout my career, I’ve encountered many changes in software applications and often had to teach myself how to use new systems. To support my teams, I have created user guides that simplify these transitions, helping coworkers quickly adapt to new tools and processes while ensuring continuity and efficiency in our operations.
+
+Here is an example of a User Guide I created for... PENDING EXAMPLE
+
 ### Infographics
 
+I enjoy creating infographics that make complex information easy to understand. In recent years, I’ve used infographics to effectively communicate processes and concepts to my teams and stakeholders. These visuals have helped make information more accessible and improved communication across various projects.
+
+Here is an example of... PENDING
+
 ### Support Documentation
+
+Air Force Weather mandates that each weather station maintain a Support Document outlining the station's responsibilities and services to its host Wing and associated units, including the necessary reciprocal support. These documents are comprehensive and require months of coordination to complete. Established documents are reviewed and updated whenever significant changes occur or on a biennial basis.
+
+Here is an example of... PENDING
 
 ### Skills
 
