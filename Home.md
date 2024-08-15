@@ -13,6 +13,28 @@
 
 ### Standard Operating Procedures
 
+In the Air Force weather career field, every weather station is mandated to document Standard Operating Procedures (SOPs) covering a comprehensive range of topics. Throughout my career, I have consistently taken the lead in writing, editing, and managing these SOPs across all the work centers I’ve been part of. The SOPs I’ve developed encompass a diverse array of critical topics, including:
+
+<table>
+    <tr>
+        <td>Terminal Aerodrome Forecast Procedures</td>
+        <td>Manual Observing Procedures</td>
+        <td>Pilot Report & Pilot-to-Metro Procedures</td> 
+    </tr>
+    <tr>
+        <td>Weather Watch, Warning, & Advisory Procedures</td>
+        <td>Severe Weather Team Procedures</td>
+        <td>Continuity of Operations Procedures</td>
+    </tr>
+    <tr>
+        <td>Emergency Evacuation Procedures</td>
+        <td>Equipment Outage Procedures</td>
+        <td>Aircraft Mishap Response Procedures</td>
+    </tr>
+</table>
+
+Here is an example of an SOP I created for... PENDING EXAMPLE
+
 ### User Guides
 
 ### Infographics
