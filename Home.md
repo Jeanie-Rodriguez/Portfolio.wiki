@@ -64,17 +64,20 @@ Here is a short training video I produced for internal use via Teams...
      <a href="https://www.youtube.com/watch?v=hnmiByvcYMU">
           <img src="https://img.youtube.com/vi/hnmiByvcYMU/0.jpg"style="width:100%;">
 
-### Skills
+## Skills
 
 I also have experience using: Microsoft 365 (Word, Excel, PowerPoint, SharePoint, Projects), Confluence...
+
 I'm taken training on using: MadCap Flare, Adobe Captivate...
 
 ## Contact Information
+
 ✉️ [jeanie.h.rodriguez@gmail.com](mailto:jeanie.h.rodriguez@gmail.com)
 
 💼 [LinkedIn](https://www.linkedin.com/in/jeanie-rodriguez/)
 
 ## Extra
+
 
 | Information Type | Description |
 --- | --- |
