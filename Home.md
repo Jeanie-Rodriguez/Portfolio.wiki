@@ -56,7 +56,7 @@ Here is an example of... PENDING
 
 ### Training Videos
 
-On the Air Force Network, we are very limited in what software we can use. As such, all the training videos I created were made using Microsoft Teams. Here is a short example...
+On the Air Force Network, we are very limited in what software we can use. As such, all the training videos I created at my office were made using Microsoft Teams. Here is a short example...
 
 <div align="left">
      <a href="https://www.youtube.com/watch?v=hnmiByvcYMU">
