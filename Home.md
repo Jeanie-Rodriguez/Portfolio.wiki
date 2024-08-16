@@ -6,6 +6,7 @@
   * [User Guides](#User-Guides)
   * [Infographics](#Infographics)
   * [Support Documentation](#Support-Documentation)
+  * [Training Videos](#Training-Videos)
 * [Skills](#Skills)
 * [Contact Information](#Contact-Information)
 
@@ -53,6 +54,14 @@ Air Force Weather mandates that each weather station maintain a Support Document
 
 Here is an example of... PENDING
 
+### Training Videos
+
+On the Air Force Network, we are very limited in what software we can use. As such, all the training videos I created were made using Microsoft Teams. Here is a short example...
+
+<div align="left">
+     <a href="https://www.youtube.com/watch?v=hnmiByvcYMU">
+          <img src="https://img.youtube.com/vi/hnmiByvcYMU/0.jpg"style="width:100%;">
+
 ### Skills
 
 ### Contact Information
@@ -67,8 +76,3 @@ This is to show I can create a table using markdown.
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do the?" |
 | Reference | Use it to provide additional information, such as a table with reference values or additional information |
-
-This is to show I can embed a video using markdown.
-<div align="left">
-     <a href="https://www.youtube.com/watch?v=-j2K3A1S5ak">
-          <img src="https://img.youtube.com/vi/-j2K3A1S5ak/0.jpg"style="width:100%;">
