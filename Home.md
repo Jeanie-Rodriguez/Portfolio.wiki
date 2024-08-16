@@ -38,13 +38,13 @@ Here is an example of an SOP I created for... PENDING EXAMPLE
 
 ### User Guides
 
-Throughout my career, I’ve encountered many changes in software applications and often had to teach myself how to use new systems. To support my teams, I have created user guides that simplify these transitions, helping coworkers quickly adapt to new tools and processes while ensuring continuity and efficiency in our operations.
+Throughout my career, I’ve encountered many changes in software applications and often had to teach myself how to use new systems. To support my teams, I have created user guides that simplify these transitions, helping coworkers quickly adapt to new tools and processes while ensuring continuity and efficiency.
 
 Here is an example of a User Guide I created for... PENDING EXAMPLE
 
 ### Infographics
 
-I enjoy creating infographics that make complex information easy to understand. In recent years, I’ve used infographics to effectively communicate processes and concepts to my teams and stakeholders. These visuals have helped make information more accessible and improved communication across various projects.
+I appreciate a great infographic and, in recent years, I started creating them to effectively breakdown and communicate complex processes and concepts to my teams and stakeholders. I have experience developing infographics using Canva and PowerPoint.
 
 Here is an example of... PENDING
 
@@ -56,7 +56,9 @@ Here is an example of... PENDING
 
 ### Training Videos
 
-On the Air Force Network, we are very limited in what software we can use. As such, all the training videos I created at my office were made using Microsoft Teams. Here is a short example...
+Due to the restrictions on software availability within the Air Force Network, I primarily utilized Microsoft Teams to create training videos for my office. However, I also have experience developing video presentations using Zoom and PowerPoint.
+
+Here is a short training video I produced for internal use via Teams...
 
 <div align="left">
      <a href="https://www.youtube.com/watch?v=hnmiByvcYMU">
