@@ -14,7 +14,7 @@
 
 ### Standard Operating Procedures
 
-In the Air Force weather career field, every weather station is mandated to document Standard Operating Procedures (SOPs) covering a comprehensive range of topics. Throughout my career, I have consistently taken the lead in writing, editing, and managing these SOPs across all the work centers I’ve been part of. The SOPs I’ve developed encompass a diverse array of critical topics, including:
+In the Air Force weather career field, every weather station is required to document Standard Operating Procedures (SOPs) that cover an established set of topics. Throughout my career, I have consistently taken the lead in writing, editing, and managing these SOPs across all the work centers I’ve been a part of. I have developed SOPs using Microsoft Word and Adobe PDF, which encompass a diverse array of topics, including:
 
 <table>
     <tr>
@@ -66,13 +66,16 @@ Here is a short training video I produced for internal use via Teams...
 
 ### Skills
 
+I also have experience using: Microsoft 365 (Word, Excel, PowerPoint, SharePoint, Projects), Confluence...
+I'm taken training on using: MadCap Flare, Adobe Captivate...
+
 ### Contact Information
 ✉️ [jeanie.h.rodriguez@gmail.com](mailto:jeanie.h.rodriguez@gmail.com)
 
 💼 [LinkedIn](https://www.linkedin.com/in/jeanie-rodriguez/)
 
 ## Extra
-This is to show I can create a table using markdown.
+
 | Information Type | Description |
 --- | --- |
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
